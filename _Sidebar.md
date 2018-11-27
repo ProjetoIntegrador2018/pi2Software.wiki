@@ -5,11 +5,11 @@
 
 - Software
   - Diagramas Arquiteturais
-    - [Diagrama de Casos de Uso]()
-    - [Diagrama de Sequência]()
-    - [Diagrama de Classes]()
+    - [Diagrama de Casos de Uso](Software---Diagrama-de-Casos-de-Uso)
+    - [Diagrama de Sequência](Software---Diagrama-de-Sequência)
+    - [Diagrama de Classes](Software---Diagrama-de-Classes)
   - Protótipo
-    - [Alta Fidelidade]()
+    - [Protótipo de Alta Fidelidade](Software---Protótipo-de-Alta-Fidelidade)
   - Documentação de Requisitos
     - [Histórias de Usuário](https://github.com/ProjetoIntegrador2018/pi2Software/issues?q=is%3Aissue+is%3Aclosed)
 

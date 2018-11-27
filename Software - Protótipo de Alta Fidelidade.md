@@ -1,4 +1,11 @@
 # Alta Fidelidade
+A tela inicial apresenta as opções de afinar, afrouxar cordas, tensionar cordas,
+desligar e modo noturno (dark).
+
+A tela de afinação apresentará a nota, frequência, progresso e a corda que está sendo afinada
+no momento bem como uma barra que será posicionada na parte inferior da tela de modo que
+o usuário possa acompanhar visualmente a variação das notas e a precisão da afinação.
+
 
 # Tela Inicial Light
 ## Versão 1.0
