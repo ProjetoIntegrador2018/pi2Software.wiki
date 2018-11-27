@@ -16,8 +16,8 @@
 - **Eletrônica**
 
 - **Estrutura**
-  - [Construção]()
-  - [Desenhos Técnicos]()
-  - [Imagens Renderizadas]()
+  - [Construção](Estrutura---Construção)
+  - [Desenhos Técnicos](Estrutura---Desenhos-Técnicos)
+  - [Imagens Renderizadas](Estrutura---Imagens-Renderizadas)
 
 - **Energia**
