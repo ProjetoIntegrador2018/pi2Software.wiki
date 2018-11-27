@@ -1,9 +1,9 @@
 
-- Vídeos e Demonstrações
+- **Vídeos e Demonstrações**
   - <a href="https://www.youtube.com/watch?v=4f9Ddp7YN3M" target="_blank">Teste de Integração</a>
   - ![Vídeo de Demonstração de Software]()
 
-- Software
+- **Software**
   - Diagramas Arquiteturais
     - [Diagrama de Casos de Uso](Software---Diagrama-de-Casos-de-Uso)
     - [Diagrama de Sequência](Software---Diagrama-de-Sequência)
@@ -13,11 +13,11 @@
   - Documentação de Requisitos
     - [Histórias de Usuário](https://github.com/ProjetoIntegrador2018/pi2Software/issues?q=is%3Aissue+is%3Aclosed)
 
-- Eletrônica
+- **Eletrônica**
 
-- Estrutura
+- **Estrutura**
   - [Construção]()
   - [Desenhos Técnicos]()
   - [Imagens Renderizadas]()
 
-- Energia
+- **Energia**
