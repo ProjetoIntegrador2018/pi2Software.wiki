@@ -7,8 +7,4 @@ ter uma visão geral do escopo do software e realmente identificar possíveis us
 sistema.
 
 ## Diagrama
-## Versão 1.0
 [[imagens/software/Diagrama_de_Casos_de_Uso.png]]
-
-## Versão 2.0
-[[imagens/software/Diagrama_de_Casos_de_Uso_V2.png]]
