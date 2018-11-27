@@ -1,7 +1,7 @@
 # Imagens Renderizadas
 
-[[imagens/estrutura/desenhos_tecnicos/afinador.png]]
+[[imagens/estrutura/imagens_randerizadas/afinador.jpg]]
 
-[[imagens/estrutura/desenhos_tecnicos/Case_2.png]]
+[[imagens/estrutura/imagens_randerizadas/Case_2.jpg]]
 
-[[imagens/estrutura/desenhos_tecnicos/Case.png]]
+[[imagens/estrutura/imagens_randerizadas/Case.jpg]]
