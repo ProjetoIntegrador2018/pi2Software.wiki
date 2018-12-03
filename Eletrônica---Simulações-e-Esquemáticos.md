@@ -1,4 +1,4 @@
-# Simulações
+# Simulações e Esquemáticos
 
 ## Esquemático Completo Captação Áudio
 [[imagens/eletronica/esquematco_completo_captacao_audio.png]]
