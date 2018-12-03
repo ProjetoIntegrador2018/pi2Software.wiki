@@ -8,6 +8,7 @@
     - [Diagrama de Casos de Uso](Software---Diagrama-de-Casos-de-Uso)
     - [Diagrama de Sequência](Software---Diagrama-de-Sequência)
     - [Diagrama de Classes](Software---Diagrama-de-Classes)
+    - [Diagrama de Pacotes](Software---Diagrama-de-Pacotes)
   - Protótipo
     - [Protótipo de Alta Fidelidade](Software---Protótipo-de-Alta-Fidelidade)
   - Documentação de Requisitos
