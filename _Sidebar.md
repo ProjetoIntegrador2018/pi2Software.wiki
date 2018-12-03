@@ -15,7 +15,7 @@
     - [Histórias de Usuário](https://github.com/ProjetoIntegrador2018/pi2Software/issues?q=is%3Aissue+is%3Aclosed)
 
 - **Eletrônica**
-  - [Simulações e Esquemáticos] - (Eletrônica---Simulações-e-Esquemáticos)
+  - [Simulações e Esquemáticos](Eletrônica---Simulações-e-Esquemáticos)
 
 - **Estrutura**
   - [Construção](Estrutura---Construção)
