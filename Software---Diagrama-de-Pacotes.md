@@ -1,4 +1,4 @@
-# Diagrama de Sequência
+# Diagrama de Pacotes
 
 ## Introdução
 O diagrama de pacotes, também conhecido como diagrama de módulos, descreve as partes do sistema em agrupamentos lógicos detalhando as dependências entre estas.
